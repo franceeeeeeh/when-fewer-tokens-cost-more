@@ -1,0 +1,7 @@
+context,policy,input_tokens,prefill_tokens,reused_positions,recomputed_tokens,state_ms,replay_s
+conventional,native,270008,38108,231900,0,173.67,28.45
+conventional,masked,270008,38108,231900,0,143.16,28.64
+conventional,signals,270008,38108,231900,0,142.38,28.45
+task_aware,native,230193,82887,147306,1487,1434.51,56.11
+task_aware,masked,230193,82887,147306,1487,1325.54,55.68
+task_aware,signals,230193,82887,147306,1487,1345.84,55.50
